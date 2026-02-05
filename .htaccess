@@ -1,0 +1,21 @@
+RewriteEngine On 
+
+RewriteCond %{HTTP_HOST} !^www\.
+RewriteCond %{HTTPS}s on(s)|offs()
+RewriteRule ^ http%1://www.%{HTTP_HOST}%{REQUEST_URI} [NE,L,R]
+
+RewriteRule ^news-details/(.*)/$ news-details.php?slug=$1 [NC,L]
+RewriteRule ^news-details/(.*)$ news-details.php?slug=$1 [NC,L]
+
+RewriteRule ^key-highlights-details/(.*)/$ key-highlights-details.html?slug=$1 [NC,L]
+RewriteRule ^key-highlights-details/(.*)$ key-highlights-details.html?slug=$1 [NC,L]
+
+RewriteRule ^blogs/(.*)/$ blogs-details.php?slug=$1 [NC,L]
+RewriteRule ^blogs/(.*)$ blogs-details.php?slug=$1 [NC,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.html [NC,L]
+
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+RewriteRule ^sitemap.xml$ sitemap.php [L]
