@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="71" height="72" viewBox="0 0 71 72">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff5020"/>
+      <stop offset="1" stop-color="#fc6600"/>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_32043" data-name="Rectangle 32043" width="55.88" height="41.765" fill="url(#linear-gradient)"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#036"/>
+      <stop offset="1" stop-color="#01264b"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_141088" data-name="Group 141088" transform="translate(13089 -4844)">
+    <ellipse id="Ellipse_1458" data-name="Ellipse 1458" cx="35.5" cy="36" rx="35.5" ry="36" transform="translate(-13089 4844)" fill="#fff"/>
+    <g id="Group_141082" data-name="Group 141082" transform="translate(-13081.482 4859.07)" clip-path="url(#clip-path)">
+      <path id="Path_11473" data-name="Path 11473" d="M27.94,8.051a6.177,6.177,0,0,0-2.069.358L1.381,17.253a2.1,2.1,0,0,0,0,3.946l5.055,1.825a14.374,14.374,0,0,0-2.244,7.718V33.2a16.563,16.563,0,0,1-1.947,7.055A23.165,23.165,0,0,1,.281,43.534a1.4,1.4,0,0,0,.777,2.2l5.588,1.4a1.391,1.391,0,0,0,1.083-.175,1.368,1.368,0,0,0,.62-.908,22.509,22.509,0,0,0-.183-9.491A19.31,19.31,0,0,0,6.986,32.89V30.743a11.594,11.594,0,0,1,2.436-7.116,10.661,10.661,0,0,1,4.3-3.117l13.708-5.387a1.394,1.394,0,1,1,1.022,2.593L14.739,23.1a8.014,8.014,0,0,0-2.811,1.886l13.935,5.029a6.16,6.16,0,0,0,4.138,0L54.5,21.2a2.1,2.1,0,0,0,0-3.946L30.01,8.409A6.177,6.177,0,0,0,27.94,8.051ZM11.177,40.879c0,3.082,7.509,6.286,16.763,6.286S44.7,43.961,44.7,40.879L43.368,28.184,30.953,32.672a8.922,8.922,0,0,1-6.024,0L12.513,28.184Z" transform="translate(0 -6.253)" fill="url(#linear-gradient-2)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <g id="Group_126899" data-name="Group 126899" transform="translate(-140 -2547)">
+    <g id="Rectangle_28794" data-name="Rectangle 28794" transform="translate(140 2547)" fill="#fff" stroke="#d9d9d9" stroke-width="1">
+      <rect width="48" height="48" rx="8" stroke="none"/>
+      <rect x="0.5" y="0.5" width="47" height="47" rx="7.5" fill="none"/>
+    </g>
+    <g id="Facebook" transform="translate(132.837 2537.207)">
+      <path id="Facebook_Icon" data-name="Facebook Icon" d="M12.829,5.2a8.162,8.162,0,0,0-2.373-.391c-.964,0-3.04.665-3.04,1.955V9.853h4.932v5.2H7.416V29.4H2.447V15.054H0v-5.2H2.447V7.234C2.447,3.284,4.153,0,8.269,0a18.721,18.721,0,0,1,5.3.587Z" transform="translate(24.163 18.793)" fill="#012951"/>
+    </g>
+  </g>
+</svg>

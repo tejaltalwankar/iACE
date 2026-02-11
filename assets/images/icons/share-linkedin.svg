@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <g id="Group_126897" data-name="Group 126897" transform="translate(-260 -2547)">
+    <g id="Rectangle_28796" data-name="Rectangle 28796" transform="translate(260 2547)" fill="#fff" stroke="#d9d9d9" stroke-width="1">
+      <rect width="48" height="48" rx="8" stroke="none"/>
+      <rect x="0.5" y="0.5" width="47" height="47" rx="7.5" fill="none"/>
+    </g>
+    <g id="LinkedIn" transform="translate(253.864 2542.207)">
+      <path id="LinkedIn_Icon" data-name="LinkedIn Icon" d="M11.674,20.848h0l-4.446,0q0-1.217,0-2.432c0-3.97.01-8.074-.106-12.127h3.857l.209,2.05h.07A5.2,5.2,0,0,1,15.7,5.977c3.22,0,5.143,2.35,5.143,6.287v8.581l-4.482,0V12.785c0-2.1-.76-3.161-2.258-3.161a2.49,2.49,0,0,0-2.294,1.7,3.3,3.3,0,0,0-.138,1.147v8.376Zm-7.122,0H.1V6.289H4.552V20.847ZM2.293,4.517A2.2,2.2,0,0,1,0,2.258,2.236,2.236,0,0,1,2.362,0,2.218,2.218,0,0,1,4.69,2.258,2.23,2.23,0,0,1,2.293,4.517Z" transform="translate(20.136 18.793)" fill="#012951"/>
+    </g>
+  </g>
+</svg>

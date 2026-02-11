@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="62.572" height="46.929" viewBox="0 0 62.572 46.929">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff5020"/>
+      <stop offset="1" stop-color="#fc6600"/>
+    </linearGradient>
+  </defs>
+  <path id="Icon_open-double-quote-serif-left" data-name="Icon open-double-quote-serif-left" d="M23.465,0A23.534,23.534,0,0,0,0,23.465V46.929H23.465V23.465H7.822A15.589,15.589,0,0,1,23.465,7.822ZM62.572,0A23.534,23.534,0,0,0,39.108,23.465V46.929H62.572V23.465H46.929A15.589,15.589,0,0,1,62.572,7.822Z" opacity="0.1" fill="url(#linear-gradient)"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g id="Group_122582" data-name="Group 122582" transform="translate(64) rotate(90)">
+    <circle id="Ellipse_1293" data-name="Ellipse 1293" cx="32" cy="32" r="32" transform="translate(0)" fill="#f3f5f9"/>
+    <g id="Icon_feather-arrow-down" data-name="Icon feather-arrow-down" transform="translate(21.5 21.027)">
+      <path id="Path_1102" data-name="Path 1102" d="M0,0V21" transform="translate(10.5 0)" fill="none" stroke="#012951" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+      <path id="Path_1103" data-name="Path 1103" d="M21,0,10.5,10.5,0,0" transform="translate(0 10.5)" fill="none" stroke="#012951" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64.022" height="78.084" viewBox="0 0 64.022 78.084">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff5020"/>
+      <stop offset="1" stop-color="#fc6600"/>
+    </linearGradient>
+  </defs>
+  <g id="noun-student-4788232" transform="translate(-198.63 -99.75)">
+    <path id="Path_10854" data-name="Path 10854" d="M315.5,347.393l9.252-13.138h-18.5Z" transform="translate(-84.862 -184.914)" fill="url(#linear-gradient)"/>
+    <path id="Path_10855" data-name="Path 10855" d="M304.186,228.021v-3.146l-15.728,6.661c-.185,0-.555.185-.74.185a1.113,1.113,0,0,1-.74-.185l-15.728-6.661v3.146A16.307,16.307,0,0,0,287.533,244.3C296.415,244.3,304.186,236.9,304.186,228.021Z" transform="translate(-57.263 -98.665)" fill="url(#linear-gradient)"/>
+    <path id="Path_10856" data-name="Path 10856" d="M262.652,350.713a16.5,16.5,0,0,0-16.468-16.468h-1.665l-12.4,17.208a1.887,1.887,0,0,1-1.48.925,1.683,1.683,0,0,1-1.48-.74l-12.4-17.208H215.1A16.5,16.5,0,0,0,198.63,350.9V362.74h64.022Z" transform="translate(0 -184.907)" fill="url(#linear-gradient)"/>
+    <path id="Path_10857" data-name="Path 10857" d="M305.566,189.88l-15.543,7.031a1.573,1.573,0,0,1-1.48,0L273,189.88v3.331l16.283,7.031,16.283-7.031Z" transform="translate(-58.643 -71.07)" fill="url(#linear-gradient)"/>
+    <path id="Path_10858" data-name="Path 10858" d="M258.231,99.75l-21.65,9.807-2.961,1.48v19.429a1.99,1.99,0,0,0,1.85,1.85,1.854,1.854,0,0,0,1.85-1.85V112.7l20.909,9.622,24.611-11.287Z" transform="translate(-27.591)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

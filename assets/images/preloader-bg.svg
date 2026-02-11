@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_31927" data-name="Rectangle 31927" width="1920" height="1080" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="Rectangle_845" data-name="Rectangle 845" width="2037" height="1193" transform="translate(94.59 17.675)" fill="#fff" stroke="#fff" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="bg" clip-path="url(#clip-path)">
+    <g id="Group_122822" data-name="Group 122822" opacity="0.4">
+      <line id="Line_134" data-name="Line 134" x2="1920" transform="translate(0.5 539.5)" fill="none" stroke="#fff" stroke-width="1"/>
+      <line id="Line_136" data-name="Line 136" x2="4" y2="1080" transform="translate(1286.5 -0.5)" fill="none" stroke="#fff" stroke-width="1"/>
+      <g id="Ellipse_1304" data-name="Ellipse 1304" transform="translate(754 -1)" fill="none" stroke="#fff" stroke-width="1">
+        <ellipse cx="530" cy="540" rx="530" ry="540" stroke="none"/>
+        <ellipse cx="530" cy="540" rx="529.5" ry="539.5" fill="none"/>
+      </g>
+      <g id="Ellipse_1305" data-name="Ellipse 1305" transform="translate(1018 252)" fill="none" stroke="#fff" stroke-width="1">
+        <ellipse cx="272.5" cy="275.5" rx="272.5" ry="275.5" stroke="none"/>
+        <ellipse cx="272.5" cy="275.5" rx="272" ry="275" fill="none"/>
+      </g>
+      <g id="Rectangle_846" data-name="Rectangle 846" transform="translate(1400 421)" fill="none" stroke="#fff" stroke-width="1">
+        <rect width="520" height="237" rx="118.5" stroke="none"/>
+        <rect x="0.5" y="0.5" width="519" height="236" rx="118" fill="none"/>
+      </g>
+      <g id="Rectangle_847" data-name="Rectangle 847" transform="translate(1286 -1)" fill="none" stroke="#fff" stroke-width="1">
+        <rect width="634" height="253" stroke="none"/>
+        <rect x="0.5" y="0.5" width="633" height="252" fill="none"/>
+      </g>
+      <g id="Rectangle_848" data-name="Rectangle 848" transform="translate(1290 803)" fill="none" stroke="#fff" stroke-width="1">
+        <rect width="630" height="276" stroke="none"/>
+        <rect x="0.5" y="0.5" width="629" height="275" fill="none"/>
+      </g>
+      <path id="Path_1148" data-name="Path 1148" d="M-407-10337h240L883.854-9257H87.046v-335.941H-167V-9257H-407v-1080" transform="translate(407 10336)" fill="none" stroke="#fff" stroke-width="1"/>
+      <g id="Ellipse_1306" data-name="Ellipse 1306" transform="translate(240 395)" fill="none" stroke="#fff" stroke-width="1">
+        <ellipse cx="136.5" cy="138" rx="136.5" ry="138" stroke="none"/>
+        <ellipse cx="136.5" cy="138" rx="136" ry="137.5" fill="none"/>
+      </g>
+      <line id="Line_135" data-name="Line 135" y2="743" transform="translate(380.5 0.5)" fill="none" stroke="#fff" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

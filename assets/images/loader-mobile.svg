@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="412" height="912" viewBox="0 0 412 912">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff5020"/>
+      <stop offset="1" stop-color="#fc6600"/>
+    </linearGradient>
+  </defs>
+  <path id="iace_bg" data-name="iace bg" d="M0,0H412V912s-108-41.7-211-41.7S0,912,0,912Z" fill="url(#linear-gradient)"/>
+</svg>

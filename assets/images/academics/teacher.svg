@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="69.982" height="70" viewBox="0 0 69.982 70">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff5020"/>
+      <stop offset="1" stop-color="#fc6600"/>
+    </linearGradient>
+  </defs>
+  <g id="noun-teacher-491456" transform="translate(-144.92 -74.916)">
+    <path id="Path_10861" data-name="Path 10861" d="M391.02,228.928a10.506,10.506,0,1,0,10.506-10.507A10.493,10.493,0,0,0,391.02,228.928Z" transform="translate(-204.11 -119.021)" fill="url(#linear-gradient)"/>
+    <path id="Path_10862" data-name="Path 10862" d="M144.92,74.917V123.9h38.5v-7h-31.5V81.915H207.9v17.5h7v-24.5Z" fill="url(#linear-gradient)"/>
+    <path id="Path_10863" data-name="Path 10863" d="M367.5,362.03a17.505,17.505,0,0,0-17.5,17.5v3.508h34.991v-3.508a17.525,17.525,0,0,0-17.485-17.5Z" transform="translate(-170.089 -238.126)" fill="url(#linear-gradient)"/>
+    <path id="Path_10864" data-name="Path 10864" d="M226.95,156.95h41.988v7H226.95Z" transform="translate(-68.034 -68.037)" fill="url(#linear-gradient)"/>
+    <path id="Path_10865" data-name="Path 10865" d="M226.95,238.98h20.995v7H226.95Z" transform="translate(-68.034 -136.071)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

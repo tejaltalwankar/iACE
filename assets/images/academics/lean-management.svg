@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64.483" height="66.956" viewBox="0 0 64.483 66.956">
+  <g id="Group_123759" data-name="Group 123759" transform="translate(0 0.456)">
+    <g id="_39_Tools" data-name="39 Tools">
+      <path id="Path_10936" data-name="Path 10936" d="M20,50H32V78H20Z" transform="translate(-17 -15)" fill="#fc4d13"/>
+      <path id="Path_10937" data-name="Path 10937" d="M78,33.48A16,16,0,0,0,66,18V35.48H58V18a16,16,0,0,0-2,30.3V78H68V48.3A16,16,0,0,0,78,33.48Z" transform="translate(-17 -15)" fill="#fc4d13"/>
+      <path id="Path_10938" data-name="Path 10938" d="M29,47V29h3V15H20V29h3V47H20l-3,3V78l3,3H32l3-3V50l-3-3Zm0,28H23V53h6Z" transform="translate(-17 -15)" fill="#fc4d13"/>
+      <path id="Path_10939" data-name="Path 10939" d="M66.75,15.09,63,18V32.48H61V18l-3.75-2.91A19,19,0,0,0,53,50.2V78l3,3H68l3-3V50.2a19,19,0,0,0-4.25-35.11Zm.12,30.43L65,48.3V75H59V48.3l-1.87-2.78a13,13,0,0,1-2.13-23V35.48l3,3h8l3-3V22.53a13,13,0,0,1-2.13,23Z" transform="translate(-17 -15)" fill="#fc4d13" stroke="#fff" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

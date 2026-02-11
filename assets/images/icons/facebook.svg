@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56">
+  <g id="Facebook" transform="translate(0.006 -0.33)">
+    <circle id="Background" cx="28" cy="28" r="28" transform="translate(-0.006 0.33)" fill="#fafafa"/>
+    <path id="Facebook_Icon" data-name="Facebook Icon" d="M7.614,3.086a4.844,4.844,0,0,0-1.408-.232c-.572,0-1.8.395-1.8,1.16V5.848H7.328V8.934H4.4v8.517H1.452V8.934H0V5.848H1.452V4.293C1.452,1.949,2.465,0,4.907,0A11.111,11.111,0,0,1,8.054.348Z" transform="translate(24.163 18.793)" fill="#012951"/>
+  </g>
+</svg>
